@@ -25,7 +25,7 @@ http://190.97.251.144:8000/play/a0e3/index.m3u8
 http://38.190.100.202:8000/play/a059/index.m3u8
 
 #EXTINF:-1 tvg-id="656" tvg-logo="https://pbo.pe/wp-content/uploads/2022/11/pbo.png" group-title="PERU",PBO
-http://191.97.61.32:8000/play/a04w/index.m3u8
+http://190.108.83.69:8000/play/a05r/index.m3u8
 
 #EXTINF:-1 tvg-id="8563mvstr.pe" tvg-logo="https://imgsvr.radiocut.site/get/crop/center/200/200/radio_logos/e0/25/e0253d3e-bf0d-4d6a-9a8b-9c5495bfcdbe.png" group-title="PERU" tvg-name="Exitosa Noticias Peru",Exitosa
 https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/tracks-v1a1/mono.m3u8
@@ -123,10 +123,10 @@ http://201.240.104.137:8000/play/a07v/index.m3u8?hls
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="1506dtv.cl" tvg-logo="https://www.pandaancha.mx/plds/articulos/froala/Sony_Movies_Logo.svg-1200x1204-503884418.png" group-title="CINEMA",Sony Movies
-http://209.61.12.132:9000/play/a08i/index.m3u8
+http://154.12.110.160:8100/play/a03y/index.m3u8
 
 #EXTINF:-1 tvg-id="1206dtv.cl" tvg-logo="https://images.seeklogo.com/logo-png/31/1/warner-channel-logo-png_seeklogo-314531.png" group-title="CINEMA",Warner TV 
-http://181.78.50.191:7225/play/a082
+http://190.60.39.220:8000/play/a071/index.m3u8
 
 #EXTINF:-1 tvg-id="hbo.py" tvg-logo="https://images.seeklogo.com/logo-png/17/1/hbo-logo-png_seeklogo-178109.png" group-title="CINEMA",HBO 
 http://38.224.22.255:8000/play/a0d1/index.m3u8
