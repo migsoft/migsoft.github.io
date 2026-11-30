@@ -189,7 +189,7 @@ http://45.188.229.33:8000/play/a1dk/index.m3u8
 #EXTINF:-1 tvg-id="124dtv.ar" tvg-logo="https://cdn.mitvstatic.com/channels/ar_el-trece_m.png" group-title="ARGENTINA",El Trece Internacional
 http://45.186.254.75:8000/play/a0bj/index.m3u8
 
-#EXTINF:-1 tvg-id="121dtv.ar" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/10/Canal-12-Trenque-Lauquen-en-vivo-Online-1536x864.png" group-title="ARGENTINA",TV Pública
+#EXTINF:-1 tvg-id="121dtv.ar" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFBzs9iSLHJIx3uVW9Dbwi-m4g0xTbaSapMNOgVusqGCGVNWUacQLMThuXIm7mahoihr1SSL_RdwLkopjinoxch99ApdbyIIpHG7EvIJvc1lQyTpoll1t5K7810X5u8MlyeqPMGGuAS1N3kBTRd4SDw9HGOKMJBSFn7rbVFNt4MfSietLY4RwciIKAoo4/s179/canal7-aniversario75.png" group-title="ARGENTINA",TV Pública
 https://g1.proy-slo.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_1080p.m3u8
 
 #EXTINF:-1 tvg-id="120dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/america-ar.png" group-title="ARGENTINA",América TV
@@ -276,7 +276,7 @@ http://190.60.39.220:8000/play/a08e/index.m3u8
 http://190.60.39.220:8000/play/a088/index.m3u8
 
 #EXTINF:-1 tvg-id="azteca7.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/azteca-7-mx.png" group-title="MEXICO" tvg-name="Azteca Mexico",Azteca 7
-http://168.228.44.241:9997/play/AZTECA7/index.m3u8
+http://200.108.187.214:8000/play/a0fm/index.m3u8
 
 #EXTINF:-1 tvg-id="azteca internacional.mx" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/azteca-international-lam.png?raw=true" group-title="MEXICO" tvg-name="Azteca internacional",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun_1080p.m3u8
@@ -288,6 +288,9 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AztecaClic.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/azteca-clic-mx.png" group-title="MEXICO" tvg-name="Azteca Clic",Az Clic
+http://45.186.106.194:9999/play/a02r/index.m3u8
+
+#EXTINF:-1 tvg-id="AztecaConecta.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/azteca-clic-mx.png" group-title="MEXICO" tvg-name="Azteca Conecta",Az Conecta
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4827
 
 #EXTINF:-1 tvg-id="AztecaUno.mx" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/01/Azteca-Uno-en-VIVO-Online-y-en-directo-directos-tv-mexico-1536x864.png" group-title="MEXICO" tvg-name="Azteca Uno Mexico",Azteca Uno
@@ -475,7 +478,7 @@ http://38.187.22.140:25501/play/a01r/index.m3u8
 #EXTINF:-1 tvg-id="612directv.cl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/dsports2-lam.png" group-title="DEPORTES",DSports 2
 http://45.188.229.33:8000/play/a1ix/index.m3u8
 #EXTINF:-1 tvg-id="179directv.cl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/dsports-plus-lam.png" group-title="DEPORTES",DSports+
-http://45.188.229.33:8000/play/a1ix/index.m3u8
+http://154.12.110.160:8100/play/a06g/index.m3u8
 
 #EXTINF:-1 tvg-id="daznF1.es" group-title="DEPORTES" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/dazn-f1-es.png",DAZN F1
 https://live91.videxhd.sbs/latamplay/daznf1/index.m3u8?api=1234
@@ -776,7 +779,7 @@ http://191.97.61.32:8000/play/a0dk/index.m3u8
 http://181.66.249.246:8000/play/a00m/index.m3u8
 
 #EXTINF:-1 tvg-id="719dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/a24-ar.png" group-title="NOTICIAS",A24
-http://138.59.227.20:8000/play/a05u/index.m3u8
+http://45.134.141.161:2200/ARG/A24/index.m3u8
 
 #EXTINF:-1 tvg-id="1715dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/la-nacion-mas-ar.png" group-title="NOTICIAS",LN+
 http://138.59.227.20:8000/play/a05y/index.m3u8
@@ -785,7 +788,7 @@ http://138.59.227.20:8000/play/a05y/index.m3u8
 http://45.188.229.33:8000/play/a1ax/index.m3u8
 
 #EXTINF:-1 tvg-id="717dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/c5n-ar.png" group-title="NOTICIAS",C5N
-http://138.59.227.20:8000/play/a05v/index.m3u8
+http://45.134.141.161:2200/ARG/C5N/index.m3u8
 
 #EXTINF:-1 tvg-id="718dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/cronica-hd-ar.png" group-title="NOTICIAS",Crónica TV
 http://138.59.227.20:8000/play/a05w/index.m3u8
