@@ -90,7 +90,7 @@ http://179.1.146.22:8000/play/a0qe/index.m3u8
 http://45.186.254.75:8000/play/a0bj/index.m3u8
 
 #EXTINF:-1 tvg-id="121dtv.ar" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFBzs9iSLHJIx3uVW9Dbwi-m4g0xTbaSapMNOgVusqGCGVNWUacQLMThuXIm7mahoihr1SSL_RdwLkopjinoxch99ApdbyIIpHG7EvIJvc1lQyTpoll1t5K7810X5u8MlyeqPMGGuAS1N3kBTRd4SDw9HGOKMJBSFn7rbVFNt4MfSietLY4RwciIKAoo4/s179/canal7-aniversario75.png" group-title="ARGENTINA",TV Pública
-http://45.134.141.161:2200/ARG/TV_Publica/index.m3u8
+https://g1.proy-slo.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_1080p.m3u8
 
 #EXTINF:-1 tvg-id="120dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/america-ar.png" group-title="ARGENTINA",América TV
 http://138.59.227.20:8000/play/a094/index.m3u8

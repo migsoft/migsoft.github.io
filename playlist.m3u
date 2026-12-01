@@ -276,7 +276,7 @@ http://190.60.39.220:8000/play/a08e/index.m3u8
 http://190.60.39.220:8000/play/a088/index.m3u8
 
 #EXTINF:-1 tvg-id="azteca7.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/azteca-7-mx.png" group-title="MEXICO" tvg-name="Azteca Mexico",Azteca 7
-http://200.108.187.214:8000/play/a0fm/index.m3u8
+http://38.58.66.239:8000/play/a0la/index.m3u8
 
 #EXTINF:-1 tvg-id="azteca internacional.mx" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/azteca-international-lam.png?raw=true" group-title="MEXICO" tvg-name="Azteca internacional",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun_1080p.m3u8
