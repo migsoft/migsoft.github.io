@@ -382,18 +382,22 @@ http://51.79.81.69:8080/live/tVoIdcGo63/3k9huT771I/124.m3u8
 https://ztnr.rtve.es/ztnr/3293681.m3u8
 #EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/tve-1-es.png" group-title="ESPAÑA" tvg-name="La 1",La 1 HD
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/tve-1-es.png" group-title="ESPAÑA" tvg-name="La 1",La 1 UHD
+http://90.163.85.113:8093/stream/66/index.m3u8
 
 #EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/tve-2-es.png" group-title="ESPAÑA" tvg-name="La 2",La 2
 https://ztnr.rtve.es/ztnr/5468585.m3u8
 #EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/tve-2-es.png" group-title="ESPAÑA" tvg-name="La 2",La 2 HD
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8   
+#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/tve-2-es.png" group-title="ESPAÑA" tvg-name="La 2",La 2 UHD
+http://90.163.85.113:8093/stream/65/index.m3u8
 
 #EXTINF:-1 tvg-id="24Horas.TV" tvg-logo="https://i.imgur.com/IUVRm5L.png" group-title="ESPAÑA",24h HD
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 
 #EXTINF:-1 tvg-id="833mvstr.cl" tvg-logo="https://i.imgur.com/iODADvi.png" group-title="ESPAÑA",TVE America
 https://rtvelivestream.rtve.es/rtvesec/int/tvei_ame_main_dvr.m3u8
-#EXTINF:-1 tvg-id="833mvstr.cl" tvg-logo="https://i.imgur.com/iODADvi.png" group-title="ESPAÑA",TVE Internacional America
+#EXTINF:-1 tvg-id="833mvstr.cl" tvg-logo="https://i.imgur.com/iODADvi.png" group-title="ESPAÑA",TVE America HD
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 
 #EXTINF:-1 tvg-id="Star TVE HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Star-TVE-logo.png" group-title="ESPAÑA",Star TVE
@@ -404,6 +408,9 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 tvg-id="762dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/antena-3-es.png" group-title="ESPAÑA",Antena 3
 http://38.224.22.255:8000/play/a00b/index.m3u8
 
+#EXTINF:-1 tvg-id="762dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/antena-3-es.png" group-title="ESPAÑA",Antena 3 UHD
+http://90.163.85.113:8093/stream/64/index.m3u8
+
 #EXTINF:-1 tvg-id="Atreseries" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/atreseries-es.png" group-title="ESPAÑA",Atreseries
 http://191.97.15.251:8000/play/a028/index.m3u8
 
@@ -411,25 +418,27 @@ http://191.97.15.251:8000/play/a028/index.m3u8
 http://38.224.22.255:8000/play/a0as/index.m3u8
 
 #EXTINF:-1 tvg-id="FDF.TV" tvg-logo="http://i.imgur.com/kgnflq9.png" group-title="ESPAÑA",FDF
-http://92.176.119.180:2095/play/a1fo
+http://90.163.85.113:8093/stream/39/index.m3u8
 
 #EXTINF:-1 tvg-id="Boing.TV" tvg-logo="http://i.imgur.com/HZmS4m1.png" group-title="ESPAÑA",Boing
-http://92.176.119.180:2095/play/a1fy
+http://90.163.85.113:8093/stream/19/index.m3u8
 
 #EXTINF:-1 tvg-id="Divinity.TV" tvg-logo="http://i.imgur.com/WmMGr10.png" group-title="ESPAÑA",Divinity
-http://92.176.119.180:2095/play/a1g1
+http://90.163.85.113:8093/stream/40/index.m3u8
 
 #EXTINF:-1 tvg-id="Energy.TV" tvg-logo="http://i.imgur.com/40s4zlU.png" group-title="ESPAÑA",Energy
-http://193.31.50.84:9981/stream/channelid/1622418641?ticket=FC53995ECF742D8B9C5D4A021D31A8A5E7173D3B&profile=pass
+http://90.163.85.113:8093/stream/18/index.m3u8
 
 #EXTINF:-1 tvg-id="Bemad.TV" tvg-logo="http://i.imgur.com/vquicgg.png" group-title="ESPAÑA",BeMad
-http://92.176.119.180:2095/play/a16r
+http://90.163.85.113:8093/stream/25/index.m3u8
 
 #EXTINF:-1 tvg-id="Cuatro.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/cuatro-es.png" group-title="ESPAÑA",Cuatro
-http://92.176.119.180:2095/play/a1g2
+http://90.163.85.113:8093/stream/42/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecinco.TV" tvg-logo="http://i.imgur.com/jn8hmGr.png" group-title="ESPAÑA",Telecinco
-http://92.176.119.180:2095/play/a1fq
+http://90.163.85.113:8093/stream/41/index.m3u8
+#EXTINF:-1 tvg-id="Telecinco.TV" tvg-logo="http://i.imgur.com/jn8hmGr.png" group-title="ESPAÑA",Telecinco UHD
+http://90.163.85.113:8093/stream/68/index.m3u8
 
 #EXTINF:-1 tvg-id="Clan.TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/spain/clan-es.png" group-title="ESPAÑA" tvg-name="Clan",Clan
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
