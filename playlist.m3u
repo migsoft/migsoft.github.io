@@ -13,11 +13,11 @@ http://38.190.100.202:8000/play/a05a/index.m3u8
 https://cloud.live.opencaster.com/playlist_480/index.m3u8
 
 #EXTINF:-1 tvg-id="194dtv.pe" tvg-logo="https://w7.pngwing.com/pngs/148/627/png-transparent-america-television-television-channel-logo-america-tv-others-television-text-logo.png" group-title="PERU",America TV
-http://190.97.251.144:8000/play/a0e2/index.m3u8
+http://191.97.62.126:9000/play/a0im/index.m3u8
 #EXTINF:-1 tvg-id="194dtv.pe" tvg-logo="https://w7.pngwing.com/pngs/148/627/png-transparent-america-television-television-channel-logo-america-tv-others-television-text-logo.png" group-title="PERU",America TV HD
 http://38.190.100.202:8000/play/a057/index.m3u8
 #EXTINF:-1 tvg-id="194dtv.pe" tvg-logo="https://w7.pngwing.com/pngs/148/627/png-transparent-america-television-television-channel-logo-america-tv-others-television-text-logo.png" group-title="PERU",America TV SD
-https://live-bd1.tv360.bitel.com.pe/manifest/america/playlist_clean_source_720p.m3u8
+http://190.97.251.144:8000/play/a0e2/index.m3u8
 
 #EXTINF:-1 tvg-id="199dtv.pe" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/04/ATV-Per%C3%BA-en-vivo-Online-1536x864.png" group-title="PERU",ATV
 http://38.190.100.202:8000/play/a05k/index.m3u8
@@ -34,7 +34,7 @@ http://190.108.80.138:8000/play/a0it/index.m3u8
 http://190.117.20.37:8000/play/a08k/index.m3u8
 
 #EXTINF:-1 tvg-id="195dtv.pe" tvg-logo="https://panamericana.pe/imagenes/logo.png" group-title="PERU",Panamericana
-http://190.97.251.144:8000/play/a0e3/index.m3u8
+http://191.97.62.126:9000/play/a0ko/index.m3u8
 #EXTINF:-1 tvg-id="195dtv.pe" tvg-logo="https://panamericana.pe/imagenes/logo.png" group-title="PERU",Panamericana HD
 http://191.97.61.32:8000/play/a0cs/index.m3u8
 #EXTINF:-1 tvg-id="195dtv.pe" tvg-logo="https://panamericana.pe/imagenes/logo.png" group-title="PERU",Panamericana SD
@@ -79,7 +79,7 @@ http://190.108.80.138:8000/play/a0ir/index.m3u8
 http://45.186.254.75:8000/play/a09q/index.m3u8
 
 #EXTINF:-1 tvg-id="547" tvg-logo="https://i.imgur.com/Y9k9XSO.png" group-title="PERU",Nativa TV
-http://201.240.104.137:8000/play/a09m/index.m3u8?hls
+http://190.108.80.138:8000/play/a036/index.m3u8
 #EXTINF:-1 tvg-id="547" tvg-logo="https://i.imgur.com/Y9k9XSO.png" group-title="PERU",Nativa TV HD
 http://190.108.80.138:8000/play/a036/index.m3u8
 #EXTINF:-1 tvg-id="547" tvg-logo="https://i.imgur.com/Y9k9XSO.png" group-title="PERU",Nativa TV SD
@@ -444,7 +444,8 @@ http://90.163.85.113:8093/stream/68/index.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
 
 #EXTINF:-1 tvg-id="603dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/world-latin-america/tnt-sports-lam.png" group-title="DEPORTES",TNT Sports 
-http://45.188.229.33:8000/play/a129/index.m3u8
+http://190.93.224.42/TNT-SPORTS-2/index.m3u8
+
 #EXTINF:-1 tvg-id="TyC Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/tyc-sports-ar.png" group-title="DEPORTES",TYC Sports
 http://45.188.229.33:8000/play/a18u/index.m3u8
 #EXTINF:-1 tvg-id="TyC Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/tyc-sports-2-ar.png" group-title="DEPORTES",TYC Sports FAN
@@ -504,8 +505,6 @@ https://live91.videxhd.sbs/tvtvhd/dazn4/index.m3u8?api=1234
 
 #EXTINF:-1 tvg-id="TUDN (México)" group-title="DEPORTES" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tudn-us.png",TUDN 
 http://154.12.110.160:8100/play/a06e/index.m3u8
-#EXTINF:-1 tvg-id="TUDN (México)" group-title="DEPORTES" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tudn-us.png",TUDN HD
-http://186.33.24.150:4000/play/a0h8/index.m3u8
 
 #EXTINF:-1 tvg-id="FR | beIN SPORTS 1" group-title="DEPORTES" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/international/beinsports/old/stacked/bein-sports-xtra-int.png",beIN SPORTS XTRA
 https://aegis-cloudfront-1.tubi.video/651ee7d3-e75b-4748-be86-422d43ff24b6/playlist.m3u8
@@ -515,13 +514,13 @@ https://bein-esp-xumo.amagi.tv/playlist.m3u8
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1509dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/cinemax-ar.png" group-title="CINEMA",Cinemax
-http://200.59.191.177:8000/play/a0pk/index.m3u8
+http://191.97.62.126:9000/play/a0hn/index.m3u8
 
 #EXTINF:-1 tvg-id="512dtv.ar" tvg-logo="https://fa-media.s3.amazonaws.com/menu/fgjli79v3a_amcnila-2024-01-tren-logos-footer-cz-10.png" group-title="CINEMA",Film & Arts
 http://209.45.101.130:8040/play/a031/index.m3u8
 
 #EXTINF:-1 tvg-id="507dtv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/argentina/cine-canal-ar.png" group-title="CINEMA",Cinecanal
-http://201.240.104.137:8000/play/a07v/index.m3u8?hls
+http://191.97.62.126:9000/play/a0ci/index.m3u8
 
 #EXTINF:-1 tvg-id="1505dtv.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d5/Cine_Sony_Logo.png" group-title="CINEMA",Sony Cine
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
@@ -537,16 +536,16 @@ http://154.12.110.160:8100/play/a04t/index.m3u8
 http://190.60.39.220:8000/play/a071/index.m3u8
 
 #EXTINF:-1 tvg-id="hbo.py" tvg-logo="https://images.seeklogo.com/logo-png/17/1/hbo-logo-png_seeklogo-178109.png" group-title="CINEMA",HBO 
-http://38.224.22.255:8000/play/a0d1/index.m3u8
+http://191.97.62.126:9000/play/a07c/index.m3u8
 
 #EXTINF:-1 tvg-id="hbo-2.mx" tvg-logo="https://images.seeklogo.com/logo-png/6/1/hbo-2-logo-png_seeklogo-65766.png" group-title="CINEMA",HBO2
 http://38.224.22.255:8000/play/a05h/index.m3u8
 
 #EXTINF:-1 tvg-id="542dtv.cl" tvg-logo="https://i.imgur.com/Wz3WemY.png" group-title="CINEMA",HBO Xtreme
-http://45.186.254.75:8000/play/a05d/index.m3u8
+http://191.97.62.126:9000/play/a0fh/index.m3u8
 
 #EXTINF:-1 tvg-id="108mvstr.pe" group-title="CINEMA" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/international/star-int.png",Star Channel
-http://190.117.20.37:8000/play/a071/index.m3u8
+http://191.97.62.126:9000/play/a0df/index.m3u8
 
 #EXTINF:-1 tvg-id="824dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/international/paramount-channel-int.png" group-title="CINEMA",Paramount Network
 http://181.224.200.5:2277/play/a0df/index.m3u8
@@ -555,10 +554,10 @@ http://181.224.200.5:2277/play/a0df/index.m3u8
 http://190.117.20.37:8000/play/a0i2/index.m3u8
 
 #EXTINF:-1 tvg-id="217dtv.cl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fx-us.png" group-title="CINEMA",FX
-http://190.117.20.37:8000/play/a0dr/index.m3u8
+http://191.97.62.126:9000/play/a0ck/index.m3u8
 
 #EXTINF:-1 tvg-id="218dtv.co" group-title="CINEMA" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicXsP3u7w3glvglhrn4G0WnDYyUECSdxJNRDQD4PRKR0zEfhLwZMJuW9u2eJIFEKP1gfxMb1heuzdK5N2d5NyHUCtgFGFvbtB2rz6hEASm56gkws611xealEPW5OPrtociTI9prSRM5l4/s320/universalch-2011.png",Universal
-http://45.186.254.75:8000/play/a04e/index.m3u8
+http://191.97.62.126:9000/play/a0ca/index.m3u8
 
 #EXTINF:-1 tvg-id="503dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/golden-mx.png" group-title="CINEMA",Golden
 http://45.186.254.75:8000/play/a034/index.m3u8
