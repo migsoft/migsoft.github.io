@@ -316,7 +316,10 @@ http://45.238.141.222:8000/play/a0pk/index.m3u8
 #EXTINF:-1 tvg-id="Unicable.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/unicable-mx.png" group-title="MEXICO",Unicable Xip
 http://45.238.141.222:8000/play/a0pl/index.m3u8
 
-#EXTINF:-1 tvg-id="231dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/telemundo-us.png" group-title="USA",Telemundo HD
+#EXTINF:-1 tvg-id="231dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/telemundo-us.png" group-title="USA",Telemundo
+http://38.95.86.246:61400/play/a020/index.m3u8
+
+#EXTINF:-1 tvg-id="231dtv.cl" tvg-logo="https://www.dafont.com/forum/attach/orig/7/8/782985.png" group-title="USA",Caso Cerrado
 https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-id="Telemundo.pr" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/united-states/us-local/telemundo/telemundo-puerto-rico-wkaq-tv-us-pr.png" group-title="USA",Telemundo PR
