@@ -239,7 +239,7 @@ http://190.60.39.220:8000/play/a08v/index.m3u8
 http://181.225.189.6:4000/play/a008
 
 #EXTINF:-1 tvg-id="138dtv.co" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/02/Canal-Institucional-Colombia-en-vivo-Online-1536x864.png" group-title="COLOMBIA",Canal Institucional
-http://181.78.8.199:8000/play/a0d0/index.m3u8
+http://179.1.139.84:8000/play/a07k/index.m3u8
 
 #EXTINF:-1 tvg-id="130dtv.co" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="COLOMBIA",RCN
 http://190.60.39.220:8000/play/a09e/index.m3u8
@@ -271,9 +271,13 @@ http://181.78.21.38:8000/play/a0b0/index.m3u8
 
 #EXTINF:-1 tvg-id="TrecePlus.co" tvg-logo="https://storage-ott.cdnmedia.tv/trecetv/logos/ysRxl14wiAONu9gAwijl8Na64E2nRZVBayhCzTLK.png" group-title="COLOMBIA",Trece+
 http://190.60.39.220:8000/play/a08e/index.m3u8
+#EXTINF:-1 tvg-id="TrecePlus.co" tvg-logo="https://storage-ott.cdnmedia.tv/trecetv/logos/ysRxl14wiAONu9gAwijl8Na64E2nRZVBayhCzTLK.png" group-title="COLOMBIA",Trece+ HD
+http://179.1.139.84:8000/play/a04b/index.m3u8
 
 #EXTINF:-1 tvg-id="634dtv.co" tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COLOMBIA",Win+
 http://190.60.39.220:8000/play/a088/index.m3u8
+#EXTINF:-1 tvg-id="634dtv.co" tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="COLOMBIA",Win+ HD
+http://179.1.139.84:8000/play/a0nr/index.m3u8
 
 #EXTINF:-1 tvg-id="azteca7.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/azteca-7-mx.png" group-title="MEXICO" tvg-name="Azteca Mexico",Azteca 7
 http://38.58.66.239:8000/play/a0la/index.m3u8
@@ -300,9 +304,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4833
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal5.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/canal-5-mx.png" group-title="MEXICO",Canal 5
-http://45.190.187.183:8080/play/a1nr
-
-#EXTINF:-1 tvg-id="Canal5.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/canal-5-mx.png" group-title="MEXICO",Canal 5 HD
 http://38.59.135.250:8001/play/a0ll/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal5.mx" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/mexico/canal-5-mx.png" group-title="MEXICO",Canal 5 SD
@@ -882,7 +883,7 @@ https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://dlgie0dznny76.cloudfront.net/wp-content/uploads/2018/02/13143430/abcnews-logo.jpg" group-title="NEWS",ABC News
-https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/index_4.m3u8
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 
 #EXTINF:-1 tvg-id="NewsmaxTV.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/newsmax-tv-us.png?raw=true" group-title="NEWS",Newsmax
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/2.m3u8
@@ -890,11 +891,8 @@ https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/2.m3u8
 #EXTINF:-1 tvg-id="Newsmax2TV.us" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="NEWS",Newsmax2
 https://nmxdistro.akamaized.net/hls/live/529965/Live_1/index.m3u8
 
-
 #EXTINF:-1 tvg-id="CheddarNews.us" tvg-logo="https://cdn-profiles.tunein.com/s296280/images/logod.png" group-title="NEWS",Cheddar News
 https://wurlcheddar.global.transmit.live/us-east-1-b/manifest/689ceac9301c34d3919676f3/ef2e159f-8a52-43fe-a741-e88f69f254e5/v1/Cheddar/samsung_us/latest/main/hls/video-avc1.640029-mp4a.40.2-4.m3u8?h=1080&playlistUri=https%253A%252F%252Fdea927ef.wurl.com%252Fv1%252FCheddar%252Fsamsung_us%252FV00000002%252F0%252FHLS%252Fplaylist_4300k.m3u8&sessionStart=1786115730118&streamPath=v1%2FCheddar%2Fsamsung_us%2Flatest%2Fmain%2Fhls%2Fplaylist.m3u8&uid=__USER_ID__&w=1920
-#EXTINF:-1 tvg-id="CheddarNews.us" tvg-logo="https://cdn-profiles.tunein.com/s296280/images/logod.png" group-title="NEWS",Cheddar News HD
-https://hls.livecdn.io/cheddar.com/cheddar/cheddar.com/cheddarTS_1080p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="706dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/international/cnn-international-int.png" group-title="NEWS",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
