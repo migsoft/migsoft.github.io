@@ -170,7 +170,7 @@ https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 https://jireh-5-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/tvmas/livestream2/chunks.m3u8?dpssid=b21095818626854b2963968a&sid=ba5t1l1xb221295459196875a109e0aa1&ndvc=0
 
 #EXTINF:-1 tvg-id="lared.cl" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Red-TV-Chile-en-vivo-Online--1536x864.png" group-title="CHILE",La Red HD
-http://181.174.228.40:8000/play/a0mm/index.m3u8
+http://8.242.175.210:8000/play/a0uk
 
 #EXTINF:-1 tvg-id="ucv-tv.cl" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/UCV-TV-en-vivo-Online-1536x864.png" group-title="CHILE",UCV HD
 https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8
