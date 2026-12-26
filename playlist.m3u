@@ -4,7 +4,7 @@
 http://38.190.100.202:8000/play/a058/index.m3u8
 
 #EXTINF:-1 tvg-id="197dtv.pe" tvg-logo="https://www.tvperu.gob.pe/themes/custom/tvwindcss/assets/images/logo_TVPEINTERNACIONAL.png" group-title="PERU",TV PERU Internacional
-http://190.97.251.144:8000/play/a0e6/index.m3u8
+http://190.108.91.206:9050/play/a0af/index.m3u8
 
 #EXTINF:-1 tvg-id="8571mvstr.pe" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/02/Canal-Ipe-Per%C3%BA-en-vivo-Online-1536x864.png" group-title="PERU",Ipe 
 http://38.190.100.202:8000/play/a05a/index.m3u8
@@ -120,14 +120,14 @@ http://179.43.96.253:8000/play/a2af/index.m3u8
 #EXTINF:-1 tvg-id="604dtv.pe" tvg-logo="https://www.cablevisionperu.pe/wp-content/uploads/1Recurso-1plancito-1.png" group-title="PERU",Liga1 MAX SD
 http://190.108.91.206:9050/play/a0ax/index.m3u8
 
-#EXTINF:-1 tvg-id="11mvstr.pe" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/8548bb65276145.Y3JvcCw5MTcsNzE4LDE4MSww.png" group-title="PERU",GolPeru
+#EXTINF:-1 tvg-id="11mvstr.pe" tvg-logo="https://vectorseek.com/wp-content/uploads/2026/11/Gol-Peru-Logo-PNG-SVG-vectorseek.com.png" group-title="PERU",GolPeru
 http://190.108.93.180:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="3mvstr.pe" tvg-logo="https://spng.pngfind.com/pngs/s/327-3279418_3000px-movistar-logo-movistar-logo-hd-png-download.png" group-title="PERU",Movistar Deportes 
 http://38.190.100.202:8000/play/a07i/index.m3u8
 
 #EXTINF:-1 tvg-id="3mvstr.pe" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/oz7wor1604169998.png" group-title="PERU",Peru Magico
-http://201.240.104.137:8000/play/a07a/index.m3u8?hls
+http://38.190.100.202:8000/play/a082/index.m3u8
 
 #EXTINF:-1 tvg-id="610dtv.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-lam.png?raw=true" group-title="PERU",DSports
 http://38.190.100.202:8000/play/a05n/index.m3u8
@@ -139,13 +139,13 @@ http://179.1.146.22:8000/play/a0ri/index.m3u8
 #EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Plus_TV_Life.svg/250px-Plus_TV_Life.svg.png" group-title="PERU",Plus Tv Life SD
 http://191.97.63.182:8888/play/a0mv/index.m3u8
 
-#EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Plus_TV_Life.svg/250px-Plus_TV_Life.svg.png" group-title="PERU",Bicolor+
+#EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://fpf.org.pe/wp-content/uploads/2026/11/BICOLOR-PREMIUM-e1794424577994.png" group-title="PERU",Bicolor+
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://fpf.org.pe/wp-content/uploads/2026/11/BICOLOR-PREMIUM-e1794424577994.png" group-title="PERU",Bicolor+ Premium
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_1080p/chunks.m3u8
 #EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://bitel.com.pe/upload/2005922/20261005/Bicolor_Premium2_25bed.png" group-title="PERU",Bicolor+ Premium 2
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://fpf.org.pe/wp-content/uploads/2026/11/BICOLOR-PREMIUM-e1794424577994.png" group-title="PERU",Bicolor+ Premium 3
+#EXTINF:-1 tvg-id="6mvstr.pe" tvg-logo="https://bitel.com.pe/upload/2005922/20261005/Bicolor_Premium2_25bed.png" group-title="PERU",Bicolor+ Premium 3
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="149dtv.cl" tvg-logo="http://i.imgur.com/f41IHoB.png" group-title="CHILE",TVN
